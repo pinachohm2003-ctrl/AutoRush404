@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Chrysler Turbine Tequila Car",
-    "script": "Chrysler built a car in 1963 that ran perfectly on Mexican tequila. Engineer George Huebner designed the Chrysler Turbine to eliminate regular gasoline. Under the hood sat a jet engine spinning at 44,000 RPM that digested diesel, kerosene, or even Chanel perfume. When Mexico’s president poured pure tequila straight into the tank, the car didn't stall—it drove off flawlessly. Yet Chrysler secretly crushed 46 of the 55 prototypes built. Why kill a jet car that ran on liquor? Heavy tax laws made alternative fuels illegal for daily driving. What fuel would you try first?",
-    "date": "2026-09-12T22:44:28.755693"
-  },
-  {
     "topic": "Ferrari 250 GTO Homologation Trick",
     "script": "The most expensive car in history was actually built on a scam. In 1962, racing rules demanded Ferrari build 100 units of the 250 GTO to qualify. Enzo Ferrari only built 36. When FIA inspectors arrived in Maranello, Enzo knew he was trapped. So he pulled a stunt. He showed them a few GTOs, then took inspectors for an espresso break. While they drank, mechanics secretly drove those exact cars to another lot. Inspectors counted them twice, approving a seventy-million-dollar legend. Makes you wonder how many icons are secret fakes.",
     "date": "2026-09-12T23:00:51.413992"
@@ -998,5 +993,10 @@
     "topic": "Oldsmobile Jetfire Turbo Fluid",
     "script": "In 1962, General Motors launched the world’s first turbocharged car, but drivers kept destroying performance with regular gasoline. Oldsmobile engineered the F-85 Jetfire V8 with massive compression. To prevent instant engine destruction from knocking, engineer Gilbert Burrell added a second tank under the hood filled with Turbo-Rocket Fluid—a blend of distilled water and methanol. The catch? If drivers let that tiny tank run dry, an automatic valve locked out the turbo boost entirely. Careless owners hated buying the fluid, turning America’s most advanced engine into useless dead weight.",
     "date": "2026-12-13T22:01:35.312217"
+  },
+  {
+    "topic": "Toyota GT-Four Turbo Cheat",
+    "script": "Inspectors checked Toyota’s rally car for hours and found nothing illegal. Yet it was hiding fifty extra horsepower in plain sight.\n\nIn 1995, WRC rules mandated a strict 34-millimeter turbo restrictor.\n\nEngineers on the Celica GT-Four added secret internal springs. When bolted into the engine, the turbo housing slid back five millimeters, bypassing the plate for massive airflow.\n\nThe trick? Unbolting the turbo for inspection triggered the springs to snap it back into a legal position instantly.\n\nIt was only caught by an anonymous tip. Was this cheating, or pure genius?",
+    "date": "2026-12-14T03:29:47.877924"
   }
 ]
