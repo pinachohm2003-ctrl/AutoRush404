@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Classic Mini Production Loss",
-    "script": "Ford spent millions tearing apart a rival’s car, only to uncover a terrifying secret. In 1959, Alec Issigonis created the original Mini. It was small, cheap, and brilliantly engineered. Ford couldn’t figure out how BMC made it so affordable. So they bought one, stripped every bolt, and tallied the manufacturing costs. What they found reshaped auto history. Mini wasn’t cheap to build. BMC was losing thirty pounds on every single sale. The most iconic car in Britain was secretly bankrupting its creator.",
-    "date": "2026-09-13T12:17:16.258039"
-  },
-  {
     "topic": "Jaguar E-Type Geneva Rush",
     "script": "In 1961, Jaguar launched the E-Type—without a car to actually show the press. Hours before the Geneva Motor Show opened, executive Bob Berry was stranded in England with the only prototype, 9600 HP. Founder William Lyons gave one order: drive flat out. Berry pushed through midnight rain across France, arriving covered in mud with twenty minutes to spare. The crowd went wild, forcing Lyons to order test driver Norman Dewis to repeat the exact same 700-mile overnight dash. Turns out, the world's most beautiful launch was born from pure panic.",
     "date": "2026-09-13T19:37:51.075278"
@@ -998,5 +993,10 @@
     "topic": "Volvo 850 BTCC Wagon",
     "script": "A British racing team entered the 1994 season with a vehicle everyone thought was a joke: a family station wagon.\n\nVolvo hired Tom Walkinshaw Racing to turn their 850 estate into a touring car competitor. Rivals laughed, until wind tunnel tests revealed a secret. The wagon's long roof generated far more rear aerodynamic downforce than traditional sedans.\n\nDriver Rickard Rydell qualified third in his first outing. Panicked rivals quickly lobbied officials to ban station wagons for 1995.\n\nTurns out the ultimate track weapon was hiding in the carpool lane.",
     "date": "2026-12-15T02:22:16.496194"
+  },
+  {
+    "topic": "Ferrari 250 GTO Homologation",
+    "script": "Enzo Ferrari pulled off the most shameless scam in racing history, and officials fell for it completely. In 1962, race rules demanded Ferrari build 100 copies of the 250 GTO to compete. But Enzo only built 36. When FIA inspectors arrived in Maranello to count them, Enzo invited them for coffee and wine. While they drank, mechanics secretly drove the exact same cars across town to a second parking lot. The inspectors counted them twice, approved the car, and created a 70 million dollar legend out of thin air. Would you have caught the trick?",
+    "date": "2026-12-15T09:45:06.877149"
   }
 ]
