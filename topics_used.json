@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Mercedes 300 SL Gullwing Origin",
-    "script": "The most iconic doors in car history weren't built for style. They were an emergency fix for a massive flaw. In 1952, Mercedes engineer Rudolf Uhlenhaut designed the 300 SL. To save weight, he used a spaceframe chassis made of steel tubes weighing only 110 pounds. But there was a catch. The tubing ran high along the sides. Standard doors were physically impossible to fit. Drivers couldn't get in. Instead of redesigning the frame, Uhlenhaut hinged the doors to the roof—accidentally creating the legendary Gullwing.",
-    "date": "2026-09-13T06:42:50.516091"
-  },
-  {
     "topic": "Classic Mini Production Loss",
     "script": "Ford spent millions tearing apart a rival’s car, only to uncover a terrifying secret. In 1959, Alec Issigonis created the original Mini. It was small, cheap, and brilliantly engineered. Ford couldn’t figure out how BMC made it so affordable. So they bought one, stripped every bolt, and tallied the manufacturing costs. What they found reshaped auto history. Mini wasn’t cheap to build. BMC was losing thirty pounds on every single sale. The most iconic car in Britain was secretly bankrupting its creator.",
     "date": "2026-09-13T12:17:16.258039"
@@ -998,5 +993,10 @@
     "topic": "1978 Dodge Lil Red Express",
     "script": "In 1978, the fastest accelerating production vehicle in America wasn't a Corvette or a Trans Am. It was a pickup truck with wooden bed panels. When EPA emissions choked seventies muscle cars, Dodge engineer Tom Hoover spotted a legal loophole. Medium-duty trucks were exempt from catalytic converters. Dodge crammed a 360 cubic inch Police Interceptor V8 into a light D150 chassis with zero smog equipment. The result? The Dodge Lil Red Express outpaced every sports car to one hundred miles per hour.",
     "date": "2026-12-14T08:43:15.193680"
+  },
+  {
+    "topic": "Volvo 850 BTCC Wagon",
+    "script": "A British racing team entered the 1994 season with a vehicle everyone thought was a joke: a family station wagon.\n\nVolvo hired Tom Walkinshaw Racing to turn their 850 estate into a touring car competitor. Rivals laughed, until wind tunnel tests revealed a secret. The wagon's long roof generated far more rear aerodynamic downforce than traditional sedans.\n\nDriver Rickard Rydell qualified third in his first outing. Panicked rivals quickly lobbied officials to ban station wagons for 1995.\n\nTurns out the ultimate track weapon was hiding in the carpool lane.",
+    "date": "2026-12-15T02:22:16.496194"
   }
 ]
