@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Jaguar E-Type Geneva Rush",
-    "script": "In 1961, Jaguar launched the E-Type—without a car to actually show the press. Hours before the Geneva Motor Show opened, executive Bob Berry was stranded in England with the only prototype, 9600 HP. Founder William Lyons gave one order: drive flat out. Berry pushed through midnight rain across France, arriving covered in mud with twenty minutes to spare. The crowd went wild, forcing Lyons to order test driver Norman Dewis to repeat the exact same 700-mile overnight dash. Turns out, the world's most beautiful launch was born from pure panic.",
-    "date": "2026-09-13T19:37:51.075278"
-  },
-  {
     "topic": "Lancia Stratos Zero Concept",
     "script": "In 1970, legendary designer Nuccio Bertone pulled up to the Lancia factory, but security refused to open the main gate. So Bertone didn't argue. He just stepped on the gas. He was driving the Stratos Zero concept—a futuristic wedge measuring a ridiculous thirty-three inches tall. Bertone drove right underneath the wooden security barrier without a single scratch. Lancia executives watched the stunt directly from their office windows. Stunned, they signed a development deal on the spot, unleashing the legendary triple World Rally champion: the Lancia Stratos.",
     "date": "2026-09-14T06:44:46.505823"
@@ -998,5 +993,10 @@
     "topic": "Ferrari 250 GTO Homologation",
     "script": "Enzo Ferrari pulled off the most shameless scam in racing history, and officials fell for it completely. In 1962, race rules demanded Ferrari build 100 copies of the 250 GTO to compete. But Enzo only built 36. When FIA inspectors arrived in Maranello to count them, Enzo invited them for coffee and wine. While they drank, mechanics secretly drove the exact same cars across town to a second parking lot. The inspectors counted them twice, approved the car, and created a 70 million dollar legend out of thin air. Would you have caught the trick?",
     "date": "2026-12-15T09:45:06.877149"
+  },
+  {
+    "topic": "McLaren Third Brake Pedal",
+    "script": "In 1997, McLaren hid a secret third pedal inside their Formula One cockpit, and rivals couldn't figure out why they were so fast. Engineer Tim Goss designed it so driver Mika Häkkinen could brake just one rear wheel mid-corner. It instantly eliminated understeer, shaving half a second every single lap. Competitors swore McLaren was running illegal software. But photographer Darren Heath noticed something weird: rear brakes glowing bright red while accelerating. He snuck a photo of the footwell after a breakdown, exposing the third pedal to the world.",
+    "date": "2026-12-16T02:31:13.704744"
   }
 ]
