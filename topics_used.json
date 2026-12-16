@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Brabham Fan Car",
-    "script": "Formula One didn’t ban this race car for breaking the rules—they banned it for throwing rocks. In 1978, designer Gordon Murray unveiled the Brabham BT46B. On paper, the giant rear fan was built just for engine cooling. In reality, it sucked air from beneath the chassis, generating massive downforce even while standing still. Niki Lauda won its debut race by 34 seconds. Panicked rivals claimed the fan shot gravel directly at their helmets. The car wasn’t illegal, but was pulled anyway. Was it a safety hazard, or just too fast?",
-    "date": "2026-09-15T06:43:43.497253"
-  },
-  {
     "topic": "Audi Quattro Origin Story",
     "script": "The most revolutionary rally car in history was inspired by a slow, seventy-five horsepower military truck. In 1977, Audi engineer Jörg Bensinger was testing prototypes in Finnish snow. His fast luxury sedans kept getting stuck. But a clunky Volkswagen Iltis army jeep effortlessly outpaced them. Bensinger realized raw power meant nothing without traction. He secretly pitched fitting four-wheel drive into a sleek sports coupe. Management scoffed, but that prototype became the legendary Audi Quattro. Makes you wonder what other army trucks are hiding supercar secrets.",
     "date": "2026-09-15T12:19:27.367171"
@@ -998,5 +993,10 @@
     "topic": "Mazda Rotary Apex Seal Secret",
     "script": "Engineers declared the rotary engine dead because of mysterious scratches inside the housing. In 1961, Mazda gambled its entire future on Felix Wankel’s smooth rotary design. But every prototype destroyed its apex seals, leaving gouges called the Devil’s Fingernails. Japan’s government even threatened to force Mazda into a merger if they failed. Lead engineer Kenichi Yamamoto assembled forty-seven young engineers to save the company. Their secret solution? Carbon-infused graphite seals. Thirty years later, that exact fix powered the legendary Mazda 787B to win Le Mans.",
     "date": "2026-12-16T17:29:01.432974"
+  },
+  {
+    "topic": "Lamborghini Miura Secret Origin",
+    "script": "Ferruccio Lamborghini banned his team from building sports cars. So three engineers created the world’s first supercar in complete secrecy. In 1965, Gian Paolo Dallara and Bob Wallace stayed after hours at Sant'Agata, designing Project P400. They mounted a four-liter V12 transversely behind the driver—a layout strictly reserved for race cars. Ferruccio thought it would ruin the company. Yet when buyers begged to purchase just the bare frame at the Turin Motor Show, he gave in. That forbidden midnight project became the legendary Lamborghini Miura.",
+    "date": "2026-12-16T20:53:58.553574"
   }
 ]
