@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Michelin Guide Origin",
-    "script": "A tire company intentionally created a restaurant guide just to destroy their own products faster. In 1900, André and Édouard Michelin faced a huge issue: France had under three thousand cars, and tire sales were dead. Their genius fix? A free travel guidebook. It mapped out distant hotels, gas stops, and rural restaurants. The hidden goal? Trick drivers into burning hundreds of miles for a hot meal, shredding tire tread at record speed. Tire wear tripled almost overnight. The world's highest culinary honor was secretly born as a scheme to sell rubber.",
-    "date": "2026-09-16T06:42:37.247540"
-  },
-  {
     "topic": "Ford GT40 Brake Trick",
     "script": "Ferrari didn't lose Le Mans in 1966 because Ford was faster. They lost because of a secret brake pin built in a California garage. During 24-hour races, replacing glowing-hot rotors took fifteen minutes. A race killer. Shelby engineer Phil Remington knew this. Before the race, he designed a quick-swap caliper system for the GT40 Mk II. When Ferrari's brakes failed, they were stranded in the pits. But Ford mechanics swapped entire rotors in under ninety seconds. That single trick secured Ford’s iconic 1-2-3 victory. Makes you wonder: how many races are actually won in the garage?",
     "date": "2026-09-16T12:18:40.667957"
@@ -998,5 +993,10 @@
     "topic": "Chrysler Turbine Car Tequila",
     "script": "In 1963, engineers built an engine that ran on perfume, peanut oil, and straight Mexican tequila. Chrysler designed the experimental A-831 turbine to kill the standard V8. It had eighty percent fewer moving parts and spun at 44,700 RPM. When Mexico's president questioned the claim, Chrysler poured tequila directly into the fuel tank—and drove away flawlessly. The engine didn't care what it burned, only that it ignited. So why don't we drive them today? The 1970 Clean Air Act outlawed its high nitrogen oxide emissions just before production. Would you trade gasoline for tequila?",
     "date": "2026-12-17T13:37:12.702860"
+  },
+  {
+    "topic": "Chaparral 2J Fan Car (variant 75)",
+    "script": "Engineers built a race car with a second engine that didn't drive the wheels at all. In 1970, Jim Hall unveiled the Chaparral 2J. Inside sat a 45-horsepower snowmobile engine. Its only job? Spin twin rear fans to suck air from beneath the body. Sealed by Lexan skirts, it created a thousand pounds of instant vacuum downforce—even while standing dead still. Rivals panicked as it crushed lap records, claiming it blasted gravel at their windshields. Banned after one season, it proved the fastest way around a track was a car that sucked.",
+    "date": "2026-12-17T17:50:54.817836"
   }
 ]
