@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Porsche 911 Name Origin",
-    "script": "The most famous Porsche in history was almost killed by a French hatchback. In 1963, Ferry Porsche debuted his new flagship sports car as the Porsche 901. They built 82 cars and printed thousands of badges. But Peugeot stopped them cold—they owned the trademark for all three-digit car names with a zero in the middle. Retooling the car emblems would cost money Porsche didn't have. So Ferry pulled off a genius budget move: he threw away the zero, doubled the number one, and created the 911.",
-    "date": "2026-09-16T19:39:00.061452"
-  },
-  {
     "topic": "BMW M1 Lamborghini Heist",
     "script": "In 1978, BMW engineers pulled off a secret midnight heist against their own business partner. They had hired Lamborghini to build their legendary M1 supercar, but Italian bankruptcy courts were about to seize everything. Desperate to save the project, a rogue team smuggled themselves into Sant Agata under cover of darkness. They grabbed confidential blueprints, fiberglass molds, and seven priceless M1 prototypes. Instead of getting arrested, BMW assembled ex-Lamborghini workers in Munich to finish the cars. That wild heist didn't just save the supercar—it birthed BMW's famous M division.",
     "date": "2026-09-17T06:44:22.067868"
@@ -998,5 +993,10 @@
     "topic": "Mercedes 300SL Gullwing Doors",
     "script": "Everyone thinks the iconic Gullwing doors were built for style. In reality, they were a desperate engineering fix to stop the frame from collapsing. In 1952, Mercedes engineer Rudolf Uhlenhaut designed the 300 SL around a lightweight spaceframe. To maximize strength, steel tubes ran high along the sides of the cockpit, right where normal doors needed to open. Cutting standard door sills meant the chassis would flex under stress. So Uhlenhaut hinged them on the roof instead. History's most stylish car feature wasn't luxury... it was a structural necessity.",
     "date": "2026-12-17T22:59:48.377809"
+  },
+  {
+    "topic": "Ferrari F40 Paint Secret",
+    "script": "Ferrari customers thought their brand-new supercar came with cheap, defective paint. When buyers received the flagship F40 in 1987, they complained the red finish was so thin you could clearly see the black Kevlar weave underneath. But Enzo Ferrari refused to fix it. Why? Chief engineer Nicola Materazzi was obsessed with weight. They stripped out carpets, radios, and actual door handles. To save extra pounds, painters sprayed just two liters of paint over the entire carbon body. That translucent finish wasn't a defect—if your F40 didn't show the weave, it had been repainted.",
+    "date": "2026-12-18T13:08:56.191432"
   }
 ]
