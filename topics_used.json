@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Citroën DS Assassination Attempt",
-    "script": "Twelve gunmen fired 140 bullets into a single car, expecting no one to survive. In 1962, French President Charles de Gaulle was ambushed in his Citroën DS. All four tires were shot out at seventy miles per hour. Any other luxury car would have flipped. But engineer Paul Magès had fitted the DS with a revolutionary hydropneumatic suspension using high-pressure gas and fluid. As the tires shredded, the system automatically rebalanced the chassis, keeping the car level. The driver floored it and escaped. Turns out, the ultimate armor wasn't steel—it was hydraulics.",
-    "date": "2026-09-17T19:38:52.778516"
-  },
-  {
     "topic": "Carroll Shelby Cobra Illusion",
     "script": "In 1962, motor magazines were convinced Carroll Shelby was mass-producing his new Cobra. They were completely wrong. Shelby had promised investors a revolution, but his factory floor was totally empty. When journalists asked to test drive different production models, Shelby couldn't admit he only had one prototype, chassis CSX2000. So every time a reviewer booked a drive, Shelby secretly towed that single car to a local body shop overnight. Yellow became blue, then red. Magazines praised an entire fleet that didn't exist, launching a legend with one repainted shell.",
     "date": "2026-09-18T12:17:44.299566"
@@ -998,5 +993,10 @@
     "topic": "Dodge Viper Lamborghini Engine",
     "script": "The ultimate American muscle car had a secret hidden right under its hood. In 1989, Chrysler wanted a brutal V10 engine for the Dodge Viper. But their only option was a heavy cast-iron block meant for pickup trucks. So Chrysler pulled a sneaky move. Because they owned Lamborghini, they sent the truck engine blueprints straight to Sant Agata. Italian engineers redesigned the cooling system and cast the entire block in aluminum. When the Viper launched in 1992, Detroit celebrated pure American muscle... secretly engineered by Lamborghini.",
     "date": "2026-12-18T23:02:08.586084"
+  },
+  {
+    "topic": "Ford GT40 Quick Change Brakes",
+    "script": "Ferrari didn’t lose Le Mans in 1966 to Ford's engine. They lost to two simple bolts. During twenty-four brutal hours, intense heat melted brake rotors. Changing red-hot pads took Ferrari over fifteen minutes. But Ford engineer Phil Remington devised a secret cheat code for the GT40 Mk II. Instead of replacing pads, mechanics swapped the entire hot brake assembly in ninety seconds. Ferrari claimed it was illegal, but the rules never forbade it. Did Ford win on speed, or by reading the fine print?",
+    "date": "2026-12-19T12:38:01.659548"
   }
 ]
