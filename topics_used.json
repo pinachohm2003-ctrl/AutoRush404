@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Carroll Shelby Cobra Illusion",
-    "script": "In 1962, motor magazines were convinced Carroll Shelby was mass-producing his new Cobra. They were completely wrong. Shelby had promised investors a revolution, but his factory floor was totally empty. When journalists asked to test drive different production models, Shelby couldn't admit he only had one prototype, chassis CSX2000. So every time a reviewer booked a drive, Shelby secretly towed that single car to a local body shop overnight. Yellow became blue, then red. Magazines praised an entire fleet that didn't exist, launching a legend with one repainted shell.",
-    "date": "2026-09-18T12:17:44.299566"
-  },
-  {
     "topic": "Silver Arrows Origin Story",
     "script": "The most famous color in racing history was actually an emergency cover-up. In June 1934, Mercedes arrived at the Nürburgring with their brand new W25 race car. But during official weigh-in, team manager Alfred Neubauer faced a nightmare. The car weighed 751 kilograms—exactly one kilo over the strict racing limit. Disqualification was hours away. So overnight, mechanics scraped off every single layer of traditional white paint, exposing the bare metallic body. It saved just enough weight to pass inspection, win the race, and accidentally create the legendary Silver Arrows.",
     "date": "2026-09-18T19:36:46.301804"
@@ -998,5 +993,10 @@
     "topic": "Ford GT40 Quick Change Brakes",
     "script": "Ferrari didn’t lose Le Mans in 1966 to Ford's engine. They lost to two simple bolts. During twenty-four brutal hours, intense heat melted brake rotors. Changing red-hot pads took Ferrari over fifteen minutes. But Ford engineer Phil Remington devised a secret cheat code for the GT40 Mk II. Instead of replacing pads, mechanics swapped the entire hot brake assembly in ninety seconds. Ferrari claimed it was illegal, but the rules never forbade it. Did Ford win on speed, or by reading the fine print?",
     "date": "2026-12-19T12:38:01.659548"
+  },
+  {
+    "topic": "Jaguar E-Type Geneva Midnight Run",
+    "script": "Jaguar launched their most iconic supercar without having the actual car at the event. In March 1961, global demand for the new E-Type exploded in Geneva, but founder William Lyons had only brought one convertible. At 10 PM in England, test driver Norman Dewis got an urgent command: drive the only coupe prototype—registration 9600 HP—700 miles overnight across Europe. Dewis floored the 3.8-liter engine through freezing fog, arriving with just twenty minutes to spare. Would modern car launches ever risk everything like this?",
+    "date": "2026-12-19T16:43:28.235578"
   }
 ]
