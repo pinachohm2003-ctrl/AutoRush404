@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Silver Arrows Origin Story",
-    "script": "The most famous color in racing history was actually an emergency cover-up. In June 1934, Mercedes arrived at the Nürburgring with their brand new W25 race car. But during official weigh-in, team manager Alfred Neubauer faced a nightmare. The car weighed 751 kilograms—exactly one kilo over the strict racing limit. Disqualification was hours away. So overnight, mechanics scraped off every single layer of traditional white paint, exposing the bare metallic body. It saved just enough weight to pass inspection, win the race, and accidentally create the legendary Silver Arrows.",
-    "date": "2026-09-18T19:36:46.301804"
-  },
-  {
     "topic": "Ford GT90 NASA tiles",
     "script": "In 1995, Ford built a supercar so violently hot it required NASA space shuttle technology just to keep from melting itself. This was the 720-horsepower Ford GT90, designed to hit 253 miles per hour. Lead engineer John Coletti bolted four turbochargers onto a custom V12 engine. The problem? At full throttle, exhaust heat spiked past 1,500 degrees Fahrenheit, blistering the bodywork. Standard shields completely failed. Ford’s extreme fix? They lined the exhaust bay with actual ceramic thermal tiles used on NASA space shuttles. It kept the prototype from incinerating itself—a true rocket on wheels.",
     "date": "2026-09-19T06:39:57.663756"
@@ -998,5 +993,10 @@
     "topic": "Jaguar E-Type Geneva Midnight Run",
     "script": "Jaguar launched their most iconic supercar without having the actual car at the event. In March 1961, global demand for the new E-Type exploded in Geneva, but founder William Lyons had only brought one convertible. At 10 PM in England, test driver Norman Dewis got an urgent command: drive the only coupe prototype—registration 9600 HP—700 miles overnight across Europe. Dewis floored the 3.8-liter engine through freezing fog, arriving with just twenty minutes to spare. Would modern car launches ever risk everything like this?",
     "date": "2026-12-19T16:43:28.235578"
+  },
+  {
+    "topic": "Ford Sierra RS500 Injectors",
+    "script": "Ford shipped five hundred street cars with half their engine electronics intentionally disconnected. In 1987, Ford needed to homologate the Sierra RS500 Cosworth for Group A racing. Chief engineer Mike Moreton built the engine with eight fuel injectors—double what a normal four-cylinder required. The twist? On every road-going car, four of those injectors weren't even plugged in. They sat completely useless in the intake. Ford added them purely so race teams could activate them without violating rules against adding hardware. They intentionally sold dead parts.",
+    "date": "2026-12-20T12:44:03.867815"
   }
 ]
