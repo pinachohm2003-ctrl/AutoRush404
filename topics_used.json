@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Plymouth Superbird Wing Secret",
-    "script": "NASA didn't design the Plymouth Superbird’s giant wing for pure aerodynamics. In 1970, Chrysler built this winged monster to dominate NASCAR at two hundred miles per hour. Engineer John Pointer sculpted the tall uprights to catch clean air above the roofline. It worked, but the exact height wasn't determined in a wind tunnel. Chrysler executives had one mandatory rule for the production version: buyers needed to use the car normally. If the wing was any lower, the trunk lid wouldn't open. So was it pure racing science, or just trunk space?",
-    "date": "2026-09-19T19:37:06.306386"
-  },
-  {
     "topic": "Honda CVCC Impala Engine",
     "script": "General Motors told Congress that new emissions laws were impossible to meet without ruining American V8s. When GM’s CEO claimed tiny Japanese tech wouldn't work on big cars, Soichiro Honda took it as a challenge. In 1973, Honda quietly bought a Chevrolet Impala V8 and shipped it straight to Tokyo. His engineers built custom CVCC cylinder heads for the giant engine and flew it back to the US EPA. The result? The V8 passed with flying colors—without a catalytic converter. So, was GM lying, or just out-engineered?",
     "date": "2026-09-20T06:40:09.051630"
@@ -998,5 +993,10 @@
     "topic": "Bertone Stratos Zero Security",
     "script": "A car designer once bypassed security at Lancia headquarters without ever lifting the gate. In 1970, Marcello Gandini needed Lancia to see his crazy prototype, the Bertone Stratos Zero. Standing just 33 inches tall, the mid-engine concept had no doors—you climbed in through the front windshield. But Lancia refused to grant him an appointment. So Gandini drove the functional car directly to their factory in Turin. When guards refused to open the barrier, Gandini pinned the throttle and slipped completely underneath the closed wooden gate. Stunned executives ran downstairs, signed the deal, and birthed a rally legend. Would you have ducked under?",
     "date": "2026-12-20T17:00:43.576885"
+  },
+  {
+    "topic": "Dodge Charger Daytona Rocket Scientist",
+    "script": "NASCAR didn't ban this car for its engine. They banned it because a rocket scientist designed it. In 1969, Dodge was losing to Ford on high-speed ovals. Desperate, they hired John Pointer from Chrysler’s missile division. Pointer ignored standard auto design and treated the Charger Daytona like a rocket—adding a nosecone and a tall twenty-three inch wing. It instantly became the first car in NASCAR history to top two hundred miles per hour. Terrified officials outlawed aero-cars the following season. Was it a race car, or a land missile?",
+    "date": "2026-12-20T22:39:51.238904"
   }
 ]
