@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Honda CVCC Impala Engine",
-    "script": "General Motors told Congress that new emissions laws were impossible to meet without ruining American V8s. When GM’s CEO claimed tiny Japanese tech wouldn't work on big cars, Soichiro Honda took it as a challenge. In 1973, Honda quietly bought a Chevrolet Impala V8 and shipped it straight to Tokyo. His engineers built custom CVCC cylinder heads for the giant engine and flew it back to the US EPA. The result? The V8 passed with flying colors—without a catalytic converter. So, was GM lying, or just out-engineered?",
-    "date": "2026-09-20T06:40:09.051630"
-  },
-  {
     "topic": "Saab 92 Bomber Paint",
     "script": "In 1949, buying Sweden’s newest car meant you got zero color choices. Every single Saab 92 left the factory in the exact same shade of dull green. Engineer Gunnar Ljungström created a remarkably sleek car with a 0.30 drag coefficient. But production budgets were tight. The secret fix? Saab never bought car paint. Instead, they raided their military aircraft hangars, using up thousands of gallons of leftover World War II bomber paint. Until 1953, every driver was actually steering military surplus. What other classic is hiding military secrets?",
     "date": "2026-09-20T12:17:01.537538"
@@ -998,5 +993,10 @@
     "topic": "Dodge Charger Daytona Rocket Scientist",
     "script": "NASCAR didn't ban this car for its engine. They banned it because a rocket scientist designed it. In 1969, Dodge was losing to Ford on high-speed ovals. Desperate, they hired John Pointer from Chrysler’s missile division. Pointer ignored standard auto design and treated the Charger Daytona like a rocket—adding a nosecone and a tall twenty-three inch wing. It instantly became the first car in NASCAR history to top two hundred miles per hour. Terrified officials outlawed aero-cars the following season. Was it a race car, or a land missile?",
     "date": "2026-12-20T22:39:51.238904"
+  },
+  {
+    "topic": "AMG Red Pig Spa 1971",
+    "script": "In 1971, race drivers burst out laughing when a massive luxury limousine pulled onto the track at Spa. It had plush leather seats, real wood trim, and weighed nearly two tons. Engineers Hans Werner Aufrecht and Erhard Melcher took a crashed Mercedes 300 SEL and bored its V8 engine out to 6.8 liters. Producing 428 horsepower, the giant destroyed tires and swigged fuel, but hit 165 miles per hour on the straights. Everyone expected it to break down, but after 24 brutal hours, it finished second overall—launching the AMG legend.",
+    "date": "2026-12-21T20:55:01.942653"
   }
 ]
