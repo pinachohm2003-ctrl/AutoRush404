@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Saab 92 Bomber Paint",
-    "script": "In 1949, buying Sweden’s newest car meant you got zero color choices. Every single Saab 92 left the factory in the exact same shade of dull green. Engineer Gunnar Ljungström created a remarkably sleek car with a 0.30 drag coefficient. But production budgets were tight. The secret fix? Saab never bought car paint. Instead, they raided their military aircraft hangars, using up thousands of gallons of leftover World War II bomber paint. Until 1953, every driver was actually steering military surplus. What other classic is hiding military secrets?",
-    "date": "2026-09-20T12:17:01.537538"
-  },
-  {
     "topic": "Bugatti Royale Train Rescue",
     "script": "In 1931, Ettore Bugatti built the ultimate luxury car, but it nearly destroyed his entire company. The Bugatti Royale packed a massive 12.7-liter engine made for royalty. Ettore manufactured twenty-five of these engines, but when the Great Depression hit, only three cars were bought. Facing bankruptcy with twenty-two leftover engines, Ettore made a crazy pivot. He didn't build a cheaper car. He bolted the engines directly into passenger trains. The Automotrice train broke rail speed records, saving Bugatti. Would hypercars exist today if Bugatti hadn't built a train?",
     "date": "2026-09-21T06:44:26.763835"
@@ -998,5 +993,10 @@
     "topic": "AMG Red Pig Spa 1971",
     "script": "In 1971, race drivers burst out laughing when a massive luxury limousine pulled onto the track at Spa. It had plush leather seats, real wood trim, and weighed nearly two tons. Engineers Hans Werner Aufrecht and Erhard Melcher took a crashed Mercedes 300 SEL and bored its V8 engine out to 6.8 liters. Producing 428 horsepower, the giant destroyed tires and swigged fuel, but hit 165 miles per hour on the straights. Everyone expected it to break down, but after 24 brutal hours, it finished second overall—launching the AMG legend.",
     "date": "2026-12-21T20:55:01.942653"
+  },
+  {
+    "topic": "Smokey Yunick Fuel Line Cheat",
+    "script": "NASCAR inspectors ripped the gas tank out of Smokey Yunick's Chevrolet Chevelle, confident they had caught him cheating. But Smokey just smiled, started the engine, and drove the car back to his garage. In 1967, NASCAR strictly limited fuel tanks to 22 gallons to force pit stops. But Smokey found a massive loophole: officials never specified fuel line size. He installed an eleven-foot long, two-inch wide fuel pipe under the chassis, holding five extra gallons of gasoline. Who needs a gas tank when your pipe is one?",
+    "date": "2026-12-22T18:56:09.326738"
   }
 ]
