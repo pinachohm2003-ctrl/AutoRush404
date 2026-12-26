@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Chrysler Airflow Wind Tunnel",
-    "script": "Your car might actually be more aerodynamic driving completely in reverse. In 1927, Chrysler engineer Carl Breer noticed military planes glided effortlessly while automobiles fought the wind. Curious, he teamed up with aviation pioneer Orville Wright to build a secret wind tunnel. They tested standard cars of the era and found something shocking: the average sedan created thirty percent less drag when driving backwards. This embarrassing truth forced Chrysler to flip automobile design entirely, creating the streamlined 1934 Airflow. Makes you wonder what modern shapes are still facing the wrong way.",
-    "date": "2026-09-28T19:42:25.985129"
-  },
-  {
     "topic": "Alfa Romeo 158 Cheese Hideout",
     "script": "The most dominant car in Formula 1 history was saved by a wheel of smelly cheese. In 1940, with Nazi troops seizing Italian race cars, Alfa Romeo engineer Giovanbattista Guidotti staged a midnight heist. He smuggled four 158 race cars out of Milan, hiding them in a dairy farm beneath hay and tons of pungent Gorgonzola. When Nazi officers inspected the barn, the suffocating stench drove them out before finding the cars. A decade later, those rescued cars won every single race of the inaugural 1950 Formula 1 season. So, was it engineering or cheese?",
     "date": "2026-09-30T12:20:24.442360"
@@ -998,5 +993,10 @@
     "topic": "Corvette ZR1 Boat Engine",
     "script": "Chevrolet built its ultimate 1990 supercar engine inside a boat factory. When GM set out to beat Ferrari with the Corvette ZR-1, Lotus designed a 375-horsepower aluminum V8 called the LT5. But Chevrolet hit a wall: their own assembly lines lacked the precision to build it. So GM made an unthinkable move. They hired Mercury Marine in Oklahoma—a company that built outboard boat motors. Marine technicians hand-assembled every single LT5 engine, powering a 175-mile-per-hour American legend. Makes you wonder how many other supercars owe their speed to the water.",
     "date": "2026-12-26T13:32:18.067117"
+  },
+  {
+    "topic": "Tatra 87 Nazi Ban",
+    "script": "During World War II, a luxury sedan earned the nickname Allied secret weapon without firing a single bullet. In 1936, Hans Ledwinka designed the Tatra 87—a streamlined machine with a rear V8 capable of 100 miles per hour. German officers seized them for the Autobahn. But that rear-engine layout concealed a lethal trap. At high speeds, sudden turns triggered violent pendulum oversteer. After dozens of high-ranking officers crashed and died, Nazi High Command officially banned their staff from driving it. Was this streamliner history's deadliest accidental assassin?",
+    "date": "2026-12-26T17:30:00.881976"
   }
 ]
