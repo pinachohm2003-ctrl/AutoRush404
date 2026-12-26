@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Alfa Romeo 158 Cheese Hideout",
-    "script": "The most dominant car in Formula 1 history was saved by a wheel of smelly cheese. In 1940, with Nazi troops seizing Italian race cars, Alfa Romeo engineer Giovanbattista Guidotti staged a midnight heist. He smuggled four 158 race cars out of Milan, hiding them in a dairy farm beneath hay and tons of pungent Gorgonzola. When Nazi officers inspected the barn, the suffocating stench drove them out before finding the cars. A decade later, those rescued cars won every single race of the inaugural 1950 Formula 1 season. So, was it engineering or cheese?",
-    "date": "2026-09-30T12:20:24.442360"
-  },
-  {
     "topic": "Cadillac V16 Secrecy Trick",
     "script": "Cadillac intentionally leaked a fake engine design in 1929 just to fool their biggest rival. Packard dominated luxury cars, and Cadillac needed to crush them. Engineer Owen Nacker was designing a massive 452-cubic-inch engine, but Cadillac told the press they were building a simple V12. Nacker worked in locked basement rooms under extreme secrecy. Packard fell for the bluff, rushing a V12 of their own. At the 1930 New York Auto Show, Cadillac pulled the sheet. It wasn't a V12—it was the world's first production V16, leaving Packard defenseless.",
     "date": "2026-09-30T19:41:18.781132"
@@ -998,5 +993,10 @@
     "topic": "Tatra 87 Nazi Ban",
     "script": "During World War II, a luxury sedan earned the nickname Allied secret weapon without firing a single bullet. In 1936, Hans Ledwinka designed the Tatra 87—a streamlined machine with a rear V8 capable of 100 miles per hour. German officers seized them for the Autobahn. But that rear-engine layout concealed a lethal trap. At high speeds, sudden turns triggered violent pendulum oversteer. After dozens of high-ranking officers crashed and died, Nazi High Command officially banned their staff from driving it. Was this streamliner history's deadliest accidental assassin?",
     "date": "2026-12-26T17:30:00.881976"
+  },
+  {
+    "topic": "AC Cobra M1 Speed Limit",
+    "script": "Britain set its national speed limit because of a single race car. Before 1965, British motorways had zero speed limits. Drivers pushed their engines to the absolute limit. But in June 1964, AC Cars needed to test their Shelby Cobra Coupe for Le Mans. Driver Jack Sears took it onto the public M1 motorway at dawn, screaming past commuters at a mind-blowing 185 miles per hour. Shocked politicians panicked over the headlines, branding it an extreme hazard. Within months, Parliament passed a permanent 70 mile-per-hour cap.",
+    "date": "2026-12-26T22:57:00.539739"
   }
 ]
