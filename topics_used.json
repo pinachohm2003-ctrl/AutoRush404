@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Tucker 48 Helicopter Engine",
-    "script": "Detroit thought they successfully killed Preston Tucker’s dream car by blocking every engine supplier in America. In 1947, big automakers secretly pressured foundries to refuse Tucker's orders for his revolutionary 48 sedan. Desperate, Tucker discovered a massive flat-six engine built for Bell helicopters. There was just one problem: it was air-cooled and melted in road tests. Tucker secretly bought the entire engine company for 1.8 million dollars, converted the aircraft motors to liquid-cooling in 18 days, and made history. All because Detroit thought...",
-    "date": "2026-10-01T12:20:46.040945"
-  },
-  {
     "topic": "Lamborghini Miura Secret Launch",
     "script": "Lamborghini’s most iconic car was unveiled to the world without an engine inside. In 1965, Ferruccio Lamborghini banned mid-engine designs, calling them useless. But engineers Gian Paolo Dallara and Bob Wallace built Project P400 in secret, fitting a 3.9-liter V12 sideways behind the driver. Just hours before the 1966 Geneva Motor Show, they realized the engine couldn't fit under the body. Their solution? Fill the engine bay with ballast and lock the hood shut. Orders flooded in anyway, spawning the world’s first supercar—from a car that couldn't even start.",
     "date": "2026-10-01T19:55:48.636999"
@@ -998,5 +993,10 @@
     "topic": "Mercedes Ice Cooled Record",
     "script": "In 1938, a Mercedes hit 268 miles per hour on a public road using a chest of ice instead of a radiator. Engineers knew traditional air intakes created massive aerodynamic drag at high speeds. So designer Josef Müller did something unthinkable for the W125 Rekordwagen. He sealed the front grille completely. To cool the supercharged V12, he packed a 500-liter ice-water tank inside the nose. It absorbed heat just long enough to finish the run. Rudolf Caracciola's public road record stood untouched for 79 years. Makes you question every car grille today.",
     "date": "2026-12-27T17:53:48.801648"
+  },
+  {
+    "topic": "McLaren F1 Gold Heat Shield",
+    "script": "Engineers wrapped this supercar engine in 24-karat gold, but it wasn't for luxury. In 1992, designer Gordon Murray created the legendary McLaren F1. But its 6.1-liter BMW V12 generated so much extreme heat, it was literally baking the lightweight carbon-fiber chassis. Normal aluminum shields were useless. Murray realized gold is the world's best infrared heat reflector. Each F1 received sixteen grams of pure gold foil inside the engine bay—making the most expensive heat shield ever built the only thing keeping the world's fastest car from melting itself.",
+    "date": "2026-12-27T23:07:45.513102"
   }
 ]
