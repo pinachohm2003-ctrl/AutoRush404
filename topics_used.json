@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Ferrari 250 Breadvan Revenge",
-    "script": "Enzo Ferrari tried to humiliate a young aristocrat by banning him from buying his top race car. In 1962, Count Giovanni Volpi wanted revenge. He hired fired Ferrari engineer Giotto Bizzarrini to build a GTO killer. They took an older Ferrari SWB and sculpted an aerodynamic, boxy tail using radical airflow theory. Enzo publicly mocked the weird shape, calling it the Breadvan. But at the 1962 Le Mans, that ugly creation blew right past Enzo’s official factory cars, running four miles per hour faster on the straight. Turns out, spite is remarkably aerodynamic.",
-    "date": "2026-10-01T06:46:34.488684"
-  },
-  {
     "topic": "Tucker 48 Helicopter Engine",
     "script": "Detroit thought they successfully killed Preston Tucker’s dream car by blocking every engine supplier in America. In 1947, big automakers secretly pressured foundries to refuse Tucker's orders for his revolutionary 48 sedan. Desperate, Tucker discovered a massive flat-six engine built for Bell helicopters. There was just one problem: it was air-cooled and melted in road tests. Tucker secretly bought the entire engine company for 1.8 million dollars, converted the aircraft motors to liquid-cooling in 18 days, and made history. All because Detroit thought...",
     "date": "2026-10-01T12:20:46.040945"
@@ -998,5 +993,10 @@
     "topic": "Empire State Building Mustang",
     "script": "Ford put a brand-new Mustang on the 86th floor of the Empire State Building, without using a crane or helicopter. How do you get a three-thousand-pound sports car a thousand feet up? In 1965, Ford engineers measured the building's passenger elevators and found the car wouldn't fit. So technician Roy Hamlin did something insane. He sliced a real Mustang into four exact sections. At two AM, crews carried the pieces up in standard elevators, bolting it together on the observation deck before sunrise. Could your elevator hold a V8?",
     "date": "2026-12-27T13:51:19.189990"
+  },
+  {
+    "topic": "Mercedes Ice Cooled Record",
+    "script": "In 1938, a Mercedes hit 268 miles per hour on a public road using a chest of ice instead of a radiator. Engineers knew traditional air intakes created massive aerodynamic drag at high speeds. So designer Josef Müller did something unthinkable for the W125 Rekordwagen. He sealed the front grille completely. To cool the supercharged V12, he packed a 500-liter ice-water tank inside the nose. It absorbed heat just long enough to finish the run. Rudolf Caracciola's public road record stood untouched for 79 years. Makes you question every car grille today.",
+    "date": "2026-12-27T17:53:48.801648"
   }
 ]
