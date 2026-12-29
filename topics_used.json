@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Smokey Yunick Gas Tank Cheat",
-    "script": "NASCAR inspectors thought they caught Smokey Yunick red-handed, until he drove away without a fuel tank. In 1968, Smokey brought a Chevrolet Chevelle to Daytona. Officials ripped out his gas tank to verify its strict 22-gallon limit. The tank was legal, but inspectors still gave him a list of nine violations. Smokey just nodded, jumped inside, cranked the V8, and shouted: “Better make it ten.” He’d secretly built an eleven-foot fuel hose holding two extra gallons of gasoline.",
-    "date": "2026-10-03T06:54:48.149869"
-  },
-  {
     "topic": "Chaparral 2J Sucker Car",
     "script": "This race car had two engines, but one never drove the wheels. In 1970, engineer Jim Hall built the Chaparral 2J to dominate Can-Am racing. Beside a massive Chevy V8, Hall installed a second engine—a tiny snowmobile motor. Its only job? Spinning two huge fans pulled from a military tank. They sucked air from under the body, creating massive downforce even at zero miles per hour. Rivals panicked when it crushed track records, forcing a complete ban after one season. Was it unfair, or pure genius?",
     "date": "2026-10-03T14:59:07.738342"
@@ -998,5 +993,10 @@
     "topic": "Oldsmobile Jetfire Water Injection",
     "script": "In 1962, buying a new Oldsmobile required purchasing a mysterious liquid from your dealer, or the engine would sabotage itself.\n\nWhen Oldsmobile launched the 1962 Jetfire—the world’s first production turbocharged car—its V8 generated intense heat.\n\nTo stop engine knock, engineer Gilbert Burrell installed a secondary tank for Turbo-Rocket Fluid: distilled water and methanol.\n\nIf that bottle ran empty, a safety valve killed all boost.\n\nDrivers forgot to refill it, assumed their turbos broke, and returned the car.\n\nThe Jetfire failed simply because owners forgot to water their car.",
     "date": "2026-12-29T02:34:29.298682"
+  },
+  {
+    "topic": "1995 Toyota WRC Turbo Cheat",
+    "script": "FIA officials called it the most brilliant cheat in racing history, and for months, nobody could prove it. In 1995, Toyota dominated World Rally despite a mandatory 34-millimeter turbo restrictor plate. Whenever scrutineers inspected the turbo, the restrictor was legal. Yet on track, Toyota gained 50 extra horsepower. The secret? Hidden Belleville springs. Under boost, air pressure slid the restrictor five millimeters open. Cut the engine, and springs snapped it shut. Toyota was banned, leaving rivals asking: was this cheating, or engineering genius?",
+    "date": "2026-12-29T15:20:11.612999"
   }
 ]
