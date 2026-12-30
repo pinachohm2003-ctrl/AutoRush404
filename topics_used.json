@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Chrysler Tequila Turbine Car",
-    "script": "In 1963, a Detroit supercar completed a high-speed test drive powered by pure Mexican tequila. Chrysler wanted to eliminate pistons completely. So engineer Elwood Engel created the Chrysler Turbine Car. Its jet-like engine spun at forty-five thousand RPM and could burn almost any liquid—kerosene, diesel, even perfume. But when Chrysler demonstrated the prototype in Mexico, President Adolfo López Mateos issued an unthinkable challenge. They poured gallons of high-proof tequila straight into the tank. The turbine didn't misfire—it ran flawlessly. So, what's hiding in your liquor cabinet?",
-    "date": "2026-10-04T02:36:17.176890"
-  },
-  {
     "topic": "BMW CSL Batmobile Wing",
     "script": "In 1973, BMW built a car so aggressive that German authorities banned its most famous part before it left the factory. To win European touring races, engineer Jochen Neerpasch needed extreme downforce on the 3.0 CSL. So his team designed a massive, functional rear wing. But German regulators stepped in, declaring the sharp spoiler an illegal road hazard. BMW didn't cancel the wing. Instead, they quietly tossed the unmounted wing right into the buyer's trunk at delivery. Customers bolted it on in their own garages, creating the iconic Batmobile. Would you risk a police ticket to drive one?",
     "date": "2026-10-04T13:57:46.323369"
@@ -998,5 +993,10 @@
     "topic": "Saab Night Panel Innovation",
     "script": "Jet fighter engineers put a button in this car that intentionally turns off your entire dashboard. In 1993, Saab introduced Night Panel on the 900. Inspired by fighter jets, engineer Stig Nygren realized bright cockpit lights cause night fatigue. One press blacked out every dial, screen, and gauge, leaving only the speedometer. But what if your engine overheats in total darkness? The computer silently monitors all sensors. If oil pressure drops, that single gauge instantly lights up. Turns out, blacking out your dash helps you see ahead.",
     "date": "2026-12-30T00:55:50.465602"
+  },
+  {
+    "topic": "Mercedes CLK GTR McLaren Mule",
+    "script": "Mercedes had 128 days to build a supercar, so they secretly bought their rival’s car. In 1997, AMG wanted to enter the FIA GT Championship, but building a chassis from scratch took a year. The solution? AMG anonymously bought a McLaren F1 GTR from a French race team. They ripped out the BMW engine and crammed in their own 6.0-liter Mercedes V12. They secretly tested this Frankenstein car at Jarama, gathering vital data to build the championship-winning CLK GTR. AMG didn’t just beat McLaren—they built on top of them.",
+    "date": "2026-12-30T14:40:52.691471"
   }
 ]
