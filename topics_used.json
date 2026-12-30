@@ -1,10 +1,5 @@
 [
   {
-    "topic": "BMW CSL Batmobile Wing",
-    "script": "In 1973, BMW built a car so aggressive that German authorities banned its most famous part before it left the factory. To win European touring races, engineer Jochen Neerpasch needed extreme downforce on the 3.0 CSL. So his team designed a massive, functional rear wing. But German regulators stepped in, declaring the sharp spoiler an illegal road hazard. BMW didn't cancel the wing. Instead, they quietly tossed the unmounted wing right into the buyer's trunk at delivery. Customers bolted it on in their own garages, creating the iconic Batmobile. Would you risk a police ticket to drive one?",
-    "date": "2026-10-04T13:57:46.323369"
-  },
-  {
     "topic": "Toyota 2000GT Nissan Origin",
     "script": "Japan’s most valuable classic car was actually rejected by the rival company that paid to design it. In 1964, Yamaha built a sleek prototype for Nissan called the A550X. But Nissan got cold feet, calling it too expensive, and canceled the contract. Yamaha secretly pitched the engineered chassis to Toyota instead. Toyota instantly signed on, dropped in a 150-horsepower twin-cam engine, and created the 1967 Toyota 2000GT. Nissan’s biggest mistake handed Toyota an icon that now sells for over a million dollars.",
     "date": "2026-10-04T18:15:48.850298"
@@ -998,5 +993,10 @@
     "topic": "Mercedes CLK GTR McLaren Mule",
     "script": "Mercedes had 128 days to build a supercar, so they secretly bought their rival’s car. In 1997, AMG wanted to enter the FIA GT Championship, but building a chassis from scratch took a year. The solution? AMG anonymously bought a McLaren F1 GTR from a French race team. They ripped out the BMW engine and crammed in their own 6.0-liter Mercedes V12. They secretly tested this Frankenstein car at Jarama, gathering vital data to build the championship-winning CLK GTR. AMG didn’t just beat McLaren—they built on top of them.",
     "date": "2026-12-30T14:40:52.691471"
+  },
+  {
+    "topic": "Audi RS2 Avant Porsche",
+    "script": "Porsche’s fastest launching car in 1994 wasn’t a supercar. It was a family station wagon. Desperate to shock rivals, Audi handed their 80 Avant to Porsche’s Zuffenhausen factory. Engineers shoved a massive turbo onto the 2.2-liter five-cylinder, cranking out 311 horsepower, then added Porsche 911 wheels and mirrors. The result was the legendary Audi RS2 Avant. But here’s what shocked everyone: from zero to thirty miles per hour, this practical five-door launched in just 1.5 seconds—making it faster off the line than a McLaren F1.",
+    "date": "2026-12-30T19:12:56.812994"
   }
 ]
