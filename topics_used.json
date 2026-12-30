@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Chaparral 2J Sucker Car",
-    "script": "This race car had two engines, but one never drove the wheels. In 1970, engineer Jim Hall built the Chaparral 2J to dominate Can-Am racing. Beside a massive Chevy V8, Hall installed a second engine—a tiny snowmobile motor. Its only job? Spinning two huge fans pulled from a military tank. They sucked air from under the body, creating massive downforce even at zero miles per hour. Rivals panicked when it crushed track records, forcing a complete ban after one season. Was it unfair, or pure genius?",
-    "date": "2026-10-03T14:59:07.738342"
-  },
-  {
     "topic": "Chrysler Tequila Turbine Car",
     "script": "In 1963, a Detroit supercar completed a high-speed test drive powered by pure Mexican tequila. Chrysler wanted to eliminate pistons completely. So engineer Elwood Engel created the Chrysler Turbine Car. Its jet-like engine spun at forty-five thousand RPM and could burn almost any liquid—kerosene, diesel, even perfume. But when Chrysler demonstrated the prototype in Mexico, President Adolfo López Mateos issued an unthinkable challenge. They poured gallons of high-proof tequila straight into the tank. The turbine didn't misfire—it ran flawlessly. So, what's hiding in your liquor cabinet?",
     "date": "2026-10-04T02:36:17.176890"
@@ -998,5 +993,10 @@
     "topic": "1995 Toyota WRC Turbo Cheat",
     "script": "FIA officials called it the most brilliant cheat in racing history, and for months, nobody could prove it. In 1995, Toyota dominated World Rally despite a mandatory 34-millimeter turbo restrictor plate. Whenever scrutineers inspected the turbo, the restrictor was legal. Yet on track, Toyota gained 50 extra horsepower. The secret? Hidden Belleville springs. Under boost, air pressure slid the restrictor five millimeters open. Cut the engine, and springs snapped it shut. Toyota was banned, leaving rivals asking: was this cheating, or engineering genius?",
     "date": "2026-12-29T15:20:11.612999"
+  },
+  {
+    "topic": "Saab Night Panel Innovation",
+    "script": "Jet fighter engineers put a button in this car that intentionally turns off your entire dashboard. In 1993, Saab introduced Night Panel on the 900. Inspired by fighter jets, engineer Stig Nygren realized bright cockpit lights cause night fatigue. One press blacked out every dial, screen, and gauge, leaving only the speedometer. But what if your engine overheats in total darkness? The computer silently monitors all sensors. If oil pressure drops, that single gauge instantly lights up. Turns out, blacking out your dash helps you see ahead.",
+    "date": "2026-12-30T00:55:50.465602"
   }
 ]
