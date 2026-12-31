@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Jaguar XJ220 Engine Switch",
-    "script": "In 1992, angry billionaires sued Jaguar for putting a hatchback engine inside a supercar. Four years earlier, buyers paid massive deposits for the XJ220, expecting a quad-turbo V12 and all-wheel drive. But chief engineer Jim Randle hit a wall. The heavy V12 failed emissions. So Jaguar secretly swapped in a twin-turbo V6 from an MG Metro rally car. Outraged customers claimed fraud—until that V6 hit 217 miles per hour, breaking the world speed record. Would you take the refund, or keep the record breaker?",
-    "date": "2026-10-04T21:27:25.997652"
-  },
-  {
     "topic": "Ford GT40 Gurney Bubble",
     "script": "Ford spent millions perfecting aerodynamics for Le Mans, but a driver modified their sleek roof with a hammer. In 1967, Ford's GT40 Mark IV was built to smash Ferrari at 210 miles per hour. But driver Dan Gurney had a problem: at six-foot-four, he couldn't fit inside wearing a helmet. With no time to redesign, fabricator Phil Remington hammered a bump straight into the roof. Engineers feared drag, but the bump actually smoothed airflow. Gurney won Le Mans, creating the legendary Gurney Bubble. So, who says brute force can't fix high-tech engineering?",
     "date": "2026-10-07T12:21:16.755674"
@@ -998,5 +993,10 @@
     "topic": "Lamborghini Countach Wing Secret",
     "script": "Every iconic Lamborghini Countach wing was secretly installed in a parking lot. In 1978, designer Marcello Gandini built the Countach completely wingless. But when buyers demanded the aggressive race look, Lamborghini had a problem. Re-certifying the body meant costly crash tests they couldn't afford. Their solution? Charge five thousand dollars for an unofficial option. After factory inspection, workers drove the finished supercar into the yard, pulled out hand drills, and bolted the spoiler on. It actually reduced top speed by ten miles per hour, but birthed an icon. Would you pay extra to go slower?",
     "date": "2026-12-31T00:34:48.233851"
+  },
+  {
+    "topic": "Blue Ferrari F1 Title",
+    "script": "Enzo Ferrari stripped the iconic racing red off his F1 cars and painted them blue and white just to spite his own country. In 1964, Italian motorsport officials refused to homologate his new 250 LM race car. Furious, Enzo surrendered his Italian racing license and swore Ferrari would never race in national red again. For the final two races, driver John Surtees competed in American NART blue. Surtees actually won the 1964 World Championship—the only time Ferrari won F1s crown in blue. Would you drive a blue Ferrari?",
+    "date": "2026-12-31T14:48:12.514367"
   }
 ]
