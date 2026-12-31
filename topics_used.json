@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Ford GT40 Gurney Bubble",
-    "script": "Ford spent millions perfecting aerodynamics for Le Mans, but a driver modified their sleek roof with a hammer. In 1967, Ford's GT40 Mark IV was built to smash Ferrari at 210 miles per hour. But driver Dan Gurney had a problem: at six-foot-four, he couldn't fit inside wearing a helmet. With no time to redesign, fabricator Phil Remington hammered a bump straight into the roof. Engineers feared drag, but the bump actually smoothed airflow. Gurney won Le Mans, creating the legendary Gurney Bubble. So, who says brute force can't fix high-tech engineering?",
-    "date": "2026-10-07T12:21:16.755674"
-  },
-  {
     "topic": "Porsche 917 pressurized frame",
     "script": "In 1969, Porsche drivers were forced to monitor a mysterious dashboard gauge that wasn't for oil or tire pressure. Engineer Norbert Singer designed the legendary Porsche 917 with an ultralight aluminum frame weighing under 100 pounds. At 230 miles per hour, that thin frame was under immense strain. So, Porsche filled the entire hollow chassis with pressurized nitrogen. If a frame crack developed during 24 hours of Le Mans, the pressure dropped immediately. The gauge wasn't measuring performance—it was a terrifying warning that the car was literally breaking.",
     "date": "2026-10-08T19:45:23.260849"
@@ -998,5 +993,10 @@
     "topic": "Blue Ferrari F1 Title",
     "script": "Enzo Ferrari stripped the iconic racing red off his F1 cars and painted them blue and white just to spite his own country. In 1964, Italian motorsport officials refused to homologate his new 250 LM race car. Furious, Enzo surrendered his Italian racing license and swore Ferrari would never race in national red again. For the final two races, driver John Surtees competed in American NART blue. Surtees actually won the 1964 World Championship—the only time Ferrari won F1s crown in blue. Would you drive a blue Ferrari?",
     "date": "2026-12-31T14:48:12.514367"
+  },
+  {
+    "topic": "Lancia 037 Monte Carlo Salt Trick",
+    "script": "In 1983, a rear-wheel-drive car destroyed Audi’s all-wheel-drive Quattro on pure ice. Audi’s Quattro seemed unbeatable in snow, leaving Lancia’s RWD 037 facing certain defeat at the Monte Carlo Rally. But Lancia team manager Cesare Fiorio spotted a wild loophole. He bought tons of road salt and secretly salted the icy mountain corners before the race. When Audi arrived on heavy studded snow tires, they unexpectedly hit melted, dry asphalt, completely shredding their rubber. Lancia swept a 1-2 victory—proving four-wheel drive isn't the only way to melt ice.",
+    "date": "2026-12-31T19:40:03.255342"
   }
 ]
