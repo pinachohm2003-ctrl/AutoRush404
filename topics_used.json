@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Mercedes Gullwing Frame Secret",
-    "script": "Mercedes didn't design the iconic Gullwing doors for style. They were forced to cover up a design flaw. In 1952, engineer Rudolf Uhlenhaut built the 300 SL with a lightweight spaceframe weighing just 110 pounds. But its high side tubes blocked traditional entry completely—passengers couldn't get inside. Scrapping the frame meant adding performance-killing weight. So Uhlenhaut cut into the roof and hinged the doors upward. An emergency engineering fix accidentally birthed the most famous doors in automotive history. Would you drive a mistake this brilliant?",
-    "date": "2026-10-10T06:46:09.909104"
-  },
-  {
     "topic": "1995 Toyota WRC Turbo Cheat",
     "script": "Race inspectors spent months searching for Toyota’s illegal 50 horsepower. Every time they measured the car, it was 100% legal. In 1995, Toyota was dominating World Rally in the Celica ST205. To limit speed, rules forced a strict restrictor plate to choke turbo airflow. Toyota’s plate looked completely stock. But hidden inside were tiny spring-loaded clips. Under heavy throttle on stage, turbo vacuum pulled the plate open, bypassing the restrictor entirely. When unscrewed for inspection, the springs snapped shut, leaving zero evidence. FIA president Max Mosley called it the cleverest cheat in racing history.",
     "date": "2026-10-10T12:18:06.850451"
@@ -998,5 +993,10 @@
     "topic": "Tyrrell P34 Six Wheeler",
     "script": "Formula One once let a car race with six wheels, and it actually dominated. In 1976, Tyrrell designer Derek Gardner wanted to solve a massive aerodynamic problem: standard front tires created huge drag. Gardner tucked four tiny ten-inch wheels behind the bodywork, doubling front grip while slashing air resistance. The Tyrrell P34 was so fast it finished one-two at the Swedish Grand Prix. But rivals did not get it banned. Goodyear killed it, by refusing to keep developing those mini front tires. Which leaves you wondering: how fast would six wheels be today?",
     "date": "2027-01-01T00:53:31.275506"
+  },
+  {
+    "topic": "Shelby Daytona Coupe Aerodynamics",
+    "script": "Ferrari laughed when they first saw Carroll Shelby’s new race car, calling it an aerodynamic nightmare. In 1964, designer Pete Brock was tasked with making the Cobra fast enough to beat Ferrari at Le Mans. Brock abruptly chopped the car's tail completely flat, relying on obscure 1930s German research. Shelby’s own team swore that flat tail would act like a parachute. Instead, it smoothed the air, instantly adding twenty miles per hour to its top speed. The Daytona Coupe stole the 1965 World Championship, proving the car Ferrari mocked was built to beat them.",
+    "date": "2027-01-01T19:35:42.261976"
   }
 ]
