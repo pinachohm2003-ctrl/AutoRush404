@@ -1,10 +1,5 @@
 [
   {
-    "topic": "1995 Toyota WRC Turbo Cheat",
-    "script": "Race inspectors spent months searching for Toyota’s illegal 50 horsepower. Every time they measured the car, it was 100% legal. In 1995, Toyota was dominating World Rally in the Celica ST205. To limit speed, rules forced a strict restrictor plate to choke turbo airflow. Toyota’s plate looked completely stock. But hidden inside were tiny spring-loaded clips. Under heavy throttle on stage, turbo vacuum pulled the plate open, bypassing the restrictor entirely. When unscrewed for inspection, the springs snapped shut, leaving zero evidence. FIA president Max Mosley called it the cleverest cheat in racing history.",
-    "date": "2026-10-10T12:18:06.850451"
-  },
-  {
     "topic": "Audi 5000 Staged Scandal",
     "script": "The scandal that almost erased Audi from America was completely staged. In 1986, national news broadcast an Audi 5000 launching forward on its own. Panic erupted, and Audi sales collapsed eighty percent. But investigators uncovered a dirty trick. The TV producers couldn't get the car to surge naturally. So they secretly drilled a hole into the transmission, pumping compressed air inside to force the pedal down on camera. Federal studies proved the car was fine—meaning Audi’s nightmare was built on a complete lie.",
     "date": "2026-10-10T19:41:12.770150"
@@ -998,5 +993,10 @@
     "topic": "Shelby Daytona Coupe Aerodynamics",
     "script": "Ferrari laughed when they first saw Carroll Shelby’s new race car, calling it an aerodynamic nightmare. In 1964, designer Pete Brock was tasked with making the Cobra fast enough to beat Ferrari at Le Mans. Brock abruptly chopped the car's tail completely flat, relying on obscure 1930s German research. Shelby’s own team swore that flat tail would act like a parachute. Instead, it smoothed the air, instantly adding twenty miles per hour to its top speed. The Daytona Coupe stole the 1965 World Championship, proving the car Ferrari mocked was built to beat them.",
     "date": "2027-01-01T19:35:42.261976"
+  },
+  {
+    "topic": "Porsche 911 Name Lawsuit",
+    "script": "Porsche’s iconic 911 was never supposed to be called the 911, until a rival threatened to sue them. In 1963, Ferry Porsche unveiled his new sports car as the Porsche 901. They even built 82 production models. But French manufacturer Peugeot sent a legal warning: they owned exclusive rights to every three-digit car name with a zero in the middle. Facing huge costs to retool, Porsche pulled off a lazy zero-dollar hack. They dropped the zero and grabbed an extra number one they already had in stock. That simple swap birthed the 911—so what happened to those original 82 cars?",
+    "date": "2027-01-02T00:52:54.997158"
   }
 ]
