@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Audi 5000 Staged Scandal",
-    "script": "The scandal that almost erased Audi from America was completely staged. In 1986, national news broadcast an Audi 5000 launching forward on its own. Panic erupted, and Audi sales collapsed eighty percent. But investigators uncovered a dirty trick. The TV producers couldn't get the car to surge naturally. So they secretly drilled a hole into the transmission, pumping compressed air inside to force the pedal down on camera. Federal studies proved the car was fine—meaning Audi’s nightmare was built on a complete lie.",
-    "date": "2026-10-10T19:41:12.770150"
-  },
-  {
     "topic": "Jaguar E-Type Speed Cheat",
     "script": "In 1961, the world’s most beautiful car set a famous speed record that was completely fake. Jaguar promised its new E-Type would hit 150 miles per hour. The problem? Production cars couldn't pass 140. To avoid embarrassment, engineer Norman Dewis modified a prototype named 9600 HP. He shaved the cylinder head, added high-octane racing fuel, and stripped the side mirrors. A journalist hit 150.4 mph on a Belgian highway, creating an instant legend. Millions bought E-Types, unaware their cars could never reach that speed. Genius marketing, or total fraud?",
     "date": "2026-10-11T06:47:20.530799"
@@ -998,5 +993,10 @@
     "topic": "Porsche 911 Name Lawsuit",
     "script": "Porsche’s iconic 911 was never supposed to be called the 911, until a rival threatened to sue them. In 1963, Ferry Porsche unveiled his new sports car as the Porsche 901. They even built 82 production models. But French manufacturer Peugeot sent a legal warning: they owned exclusive rights to every three-digit car name with a zero in the middle. Facing huge costs to retool, Porsche pulled off a lazy zero-dollar hack. They dropped the zero and grabbed an extra number one they already had in stock. That simple swap birthed the 911—so what happened to those original 82 cars?",
     "date": "2027-01-02T00:52:54.997158"
+  },
+  {
+    "topic": "Subaru BRAT Chicken Tax",
+    "script": "A bizarre tax law forced a carmaker to bolt plastic seats directly into the open bed of a truck. In 1978, the US hit imported light trucks with a brutal 25% tariff. Subaru wanted to sell their new BRAT pickup in America, but that tax would kill sales. Then came the loophole: passenger cars paid just 2.5%. So Subaru welded two plastic seats into the cargo bed, added seatbelts, and claimed it was a car. US Customs bought it, saving Subaru millions—proving the ultimate tax dodge was right out in the open.",
+    "date": "2027-01-02T13:58:01.803163"
   }
 ]
